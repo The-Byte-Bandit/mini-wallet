@@ -1,0 +1,407 @@
+[
+  {
+    "id": "txn-001",
+    "date": "2024-12-18",
+    "merchant": "Whole Foods Market",
+    "category": "Food",
+    "amount": -87.43,
+    "accountId": "main",
+    "description": "Weekly groceries"
+  },
+  {
+    "id": "txn-002",
+    "date": "2024-12-17",
+    "merchant": "Uber",
+    "category": "Transport",
+    "amount": -24.50,
+    "accountId": "main",
+    "description": "Ride to airport"
+  },
+  {
+    "id": "txn-003",
+    "date": "2024-12-17",
+    "merchant": "Salary Deposit",
+    "category": "Income",
+    "amount": 3500.00,
+    "accountId": "main",
+    "description": "Monthly salary"
+  },
+  {
+    "id": "txn-004",
+    "date": "2024-12-16",
+    "merchant": "Netflix",
+    "category": "Entertainment",
+    "amount": -15.99,
+    "accountId": "main",
+    "description": "Monthly subscription"
+  },
+  {
+    "id": "txn-005",
+    "date": "2024-12-15",
+    "merchant": "Shell Gas Station",
+    "category": "Transport",
+    "amount": -52.30,
+    "accountId": "main",
+    "description": "Fuel"
+  },
+  {
+    "id": "txn-006",
+    "date": "2024-12-14",
+    "merchant": "Amazon",
+    "category": "Shopping",
+    "amount": -129.99,
+    "accountId": "main",
+    "description": "Electronics purchase"
+  },
+  {
+    "id": "txn-007",
+    "date": "2024-12-13",
+    "merchant": "Starbucks",
+    "category": "Food",
+    "amount": -6.75,
+    "accountId": "main",
+    "description": "Morning coffee"
+  },
+  {
+    "id": "txn-008",
+    "date": "2024-12-12",
+    "merchant": "Electric Company",
+    "category": "Bills",
+    "amount": -145.00,
+    "accountId": "main",
+    "description": "Monthly electricity"
+  },
+  {
+    "id": "txn-009",
+    "date": "2024-12-11",
+    "merchant": "Transfer from Savings",
+    "category": "Transfer",
+    "amount": 500.00,
+    "accountId": "main",
+    "description": "Internal transfer"
+  },
+  {
+    "id": "txn-010",
+    "date": "2024-12-11",
+    "merchant": "Transfer to Main",
+    "category": "Transfer",
+    "amount": -500.00,
+    "accountId": "savings",
+    "description": "Internal transfer"
+  },
+  {
+    "id": "txn-011",
+    "date": "2024-12-10",
+    "merchant": "Gym Membership",
+    "category": "Health",
+    "amount": -49.99,
+    "accountId": "main",
+    "description": "Monthly gym fee"
+  },
+  {
+    "id": "txn-012",
+    "date": "2024-12-09",
+    "merchant": "Trader Joe's",
+    "category": "Food",
+    "amount": -62.15,
+    "accountId": "main",
+    "description": "Groceries"
+  },
+  {
+    "id": "txn-013",
+    "date": "2024-12-08",
+    "merchant": "Interest Payment",
+    "category": "Income",
+    "amount": 12.50,
+    "accountId": "savings",
+    "description": "Monthly interest"
+  },
+  {
+    "id": "txn-014",
+    "date": "2024-12-07",
+    "merchant": "Apple Store",
+    "category": "Shopping",
+    "amount": -199.00,
+    "accountId": "main",
+    "description": "AirPods Pro"
+  },
+  {
+    "id": "txn-015",
+    "date": "2024-12-06",
+    "merchant": "Metro Transit",
+    "category": "Transport",
+    "amount": -50.00,
+    "accountId": "main",
+    "description": "Monthly pass"
+  },
+  {
+    "id": "txn-016",
+    "date": "2024-12-05",
+    "merchant": "Spotify",
+    "category": "Entertainment",
+    "amount": -9.99,
+    "accountId": "main",
+    "description": "Music subscription"
+  },
+  {
+    "id": "txn-017",
+    "date": "2024-12-04",
+    "merchant": "Chipotle",
+    "category": "Food",
+    "amount": -14.25,
+    "accountId": "main",
+    "description": "Lunch"
+  },
+  {
+    "id": "txn-018",
+    "date": "2024-12-03",
+    "merchant": "Water Utility",
+    "category": "Bills",
+    "amount": -45.00,
+    "accountId": "main",
+    "description": "Water bill"
+  },
+  {
+    "id": "txn-019",
+    "date": "2024-12-02",
+    "merchant": "Target",
+    "category": "Shopping",
+    "amount": -78.50,
+    "accountId": "main",
+    "description": "Household items"
+  },
+  {
+    "id": "txn-020",
+    "date": "2024-12-01",
+    "merchant": "Freelance Payment",
+    "category": "Income",
+    "amount": 750.00,
+    "accountId": "main",
+    "description": "Side project payment"
+  },
+  {
+    "id": "txn-021",
+    "date": "2024-11-30",
+    "merchant": "CVS Pharmacy",
+    "category": "Health",
+    "amount": -23.45,
+    "accountId": "main",
+    "description": "Prescription"
+  },
+  {
+    "id": "txn-022",
+    "date": "2024-11-29",
+    "merchant": "Lyft",
+    "category": "Transport",
+    "amount": -18.75,
+    "accountId": "main",
+    "description": "Ride home"
+  },
+  {
+    "id": "txn-023",
+    "date": "2024-11-28",
+    "merchant": "McDonald's",
+    "category": "Food",
+    "amount": -12.99,
+    "accountId": "main",
+    "description": "Quick meal"
+  },
+  {
+    "id": "txn-024",
+    "date": "2024-11-27",
+    "merchant": "Disney+",
+    "category": "Entertainment",
+    "amount": -7.99,
+    "accountId": "main",
+    "description": "Streaming subscription"
+  },
+  {
+    "id": "txn-025",
+    "date": "2024-11-26",
+    "merchant": "Costco",
+    "category": "Shopping",
+    "amount": -245.67,
+    "accountId": "main",
+    "description": "Bulk shopping"
+  },
+  {
+    "id": "txn-026",
+    "date": "2024-11-25",
+    "merchant": "Internet Provider",
+    "category": "Bills",
+    "amount": -79.99,
+    "accountId": "main",
+    "description": "Monthly internet"
+  },
+  {
+    "id": "txn-027",
+    "date": "2024-11-24",
+    "merchant": "Dividend Income",
+    "category": "Income",
+    "amount": 35.00,
+    "accountId": "savings",
+    "description": "Quarterly dividend"
+  },
+  {
+    "id": "txn-028",
+    "date": "2024-11-23",
+    "merchant": "Planet Fitness",
+    "category": "Health",
+    "amount": -22.99,
+    "accountId": "main",
+    "description": "Annual fee"
+  },
+  {
+    "id": "txn-029",
+    "date": "2024-11-22",
+    "merchant": "Walgreens",
+    "category": "Health",
+    "amount": -15.50,
+    "accountId": "main",
+    "description": "Vitamins"
+  },
+  {
+    "id": "txn-030",
+    "date": "2024-11-21",
+    "merchant": "Panera Bread",
+    "category": "Food",
+    "amount": -18.45,
+    "accountId": "main",
+    "description": "Lunch meeting"
+  },
+  {
+    "id": "txn-031",
+    "date": "2024-11-20",
+    "merchant": "BP Gas Station",
+    "category": "Transport",
+    "amount": -48.00,
+    "accountId": "main",
+    "description": "Fuel"
+  },
+  {
+    "id": "txn-032",
+    "date": "2024-11-19",
+    "merchant": "Best Buy",
+    "category": "Shopping",
+    "amount": -159.99,
+    "accountId": "main",
+    "description": "Headphones"
+  },
+  {
+    "id": "txn-033",
+    "date": "2024-11-18",
+    "merchant": "Phone Bill",
+    "category": "Bills",
+    "amount": -85.00,
+    "accountId": "main",
+    "description": "Mobile service"
+  },
+  {
+    "id": "txn-034",
+    "date": "2024-11-17",
+    "merchant": "Bonus Payment",
+    "category": "Income",
+    "amount": 1200.00,
+    "accountId": "main",
+    "description": "Quarterly bonus"
+  },
+  {
+    "id": "txn-035",
+    "date": "2024-11-16",
+    "merchant": "Uber Eats",
+    "category": "Food",
+    "amount": -32.50,
+    "accountId": "main",
+    "description": "Dinner delivery"
+  },
+  {
+    "id": "txn-036",
+    "date": "2024-11-15",
+    "merchant": "HBO Max",
+    "category": "Entertainment",
+    "amount": -14.99,
+    "accountId": "main",
+    "description": "Streaming subscription"
+  },
+  {
+    "id": "txn-037",
+    "date": "2024-11-14",
+    "merchant": "Parking Garage",
+    "category": "Transport",
+    "amount": -25.00,
+    "accountId": "main",
+    "description": "Monthly parking"
+  },
+  {
+    "id": "txn-038",
+    "date": "2024-11-13",
+    "merchant": "HomeDepot",
+    "category": "Shopping",
+    "amount": -89.99,
+    "accountId": "main",
+    "description": "Garden supplies"
+  },
+  {
+    "id": "txn-039",
+    "date": "2024-11-12",
+    "merchant": "Gas Bill",
+    "category": "Bills",
+    "amount": -65.00,
+    "accountId": "main",
+    "description": "Natural gas utility"
+  },
+  {
+    "id": "txn-040",
+    "date": "2024-11-11",
+    "merchant": "Doctor Visit",
+    "category": "Health",
+    "amount": -150.00,
+    "accountId": "main",
+    "description": "Copay"
+  },
+  {
+    "id": "txn-041",
+    "date": "2024-11-10",
+    "merchant": "Chick-fil-A",
+    "category": "Food",
+    "amount": -11.25,
+    "accountId": "main",
+    "description": "Lunch"
+  },
+  {
+    "id": "txn-042",
+    "date": "2024-11-09",
+    "merchant": "Transfer to Savings",
+    "category": "Transfer",
+    "amount": -300.00,
+    "accountId": "main",
+    "description": "Monthly savings"
+  },
+  {
+    "id": "txn-043",
+    "date": "2024-11-09",
+    "merchant": "Transfer from Main",
+    "category": "Transfer",
+    "amount": 300.00,
+    "accountId": "savings",
+    "description": "Monthly savings"
+  },
+  {
+    "id": "txn-044",
+    "date": "2024-11-08",
+    "merchant": "Nordstrom",
+    "category": "Shopping",
+    "amount": -175.00,
+    "accountId": "main",
+    "description": "Clothing"
+  },
+  {
+    "id": "txn-045",
+    "date": "2024-11-07",
+    "merchant": "Movie Theater",
+    "category": "Entertainment",
+    "amount": -28.00,
+    "accountId": "main",
+    "description": "Movie tickets"
+  }
+]

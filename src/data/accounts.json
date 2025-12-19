@@ -1,0 +1,16 @@
+[
+  {
+    "id": "main",
+    "name": "Main Account",
+    "balance": 5420.75,
+    "type": "checking",
+    "icon": "wallet"
+  },
+  {
+    "id": "savings",
+    "name": "Savings",
+    "balance": 12350.00,
+    "type": "savings",
+    "icon": "piggy-bank"
+  }
+]
