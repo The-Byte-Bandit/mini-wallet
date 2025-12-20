@@ -46,7 +46,7 @@ export const TransactionFilters = () => {
           />
           <Input
             type="search"
-            placeholder="Search by merchant..."
+            placeholder="Search..."
             value={filters.searchQuery}
             onChange={(e) => setFilters({ searchQuery: e.target.value })}
             className="pl-10"
